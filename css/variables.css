@@ -1,0 +1,94 @@
+:root {
+  /* Цвета из макета Fitness */
+  --color-background: #fffafb;
+  --color-surface: #fff;
+  --color-footer: rgb(255 243 244 / 90%);
+  --color-heading: #3a1212;
+  --color-text: #504747;
+  --color-accent: #ff2625;
+  --color-nav: #837171;
+  --color-placeholder: #9b9dac;
+  --color-copyright: #a69b9b;
+  --color-border: #e1e1e1;
+  --color-instructor-name: #000;
+
+  --font-heading: "Josefin Sans", "Trebuchet MS", sans-serif;
+  --font-body: "Alegreya", Georgia, serif;
+  --line-height-body: 1.6;
+  --line-height-heading: 1.3;
+  --line-height-hero: 1.1;
+
+  /* Базовые размеры для узких экранов */
+  --font-size-hero: 2.5rem;
+  --font-size-title: 1.875rem;
+  --font-size-label: 1.125rem;
+  --font-size-body: 1.125rem;
+  --font-size-button: 1.1875rem;
+  --font-size-copyright: 0.875rem;
+
+  --container-width: 1170px;
+  --page-gutter: 16px;
+  --section-gap: clamp(64px, 16vw, 88px);
+  --action-gap: 24px;
+  --button-height: 48px;
+  --button-width: 100%;
+
+  --shadow-button: 0 20px 40px rgb(255 155 154 / 25%);
+  --shadow-card: 0 40px 120px rgb(255 169 169 / 15%);
+  --shadow-quote: 0 40px 80px rgb(255 169 169 / 15%);
+  --shadow-form: 0 40px 80px rgb(255 169 169 / 25%);
+  --transition-duration: 180ms;
+}
+
+/* От 360 px */
+@media (min-width: 22.5em) {
+  :root {
+    --page-gutter: 20px;
+    --font-size-hero: 2.875rem;
+  }
+}
+
+/* От 768 px */
+@media (min-width: 48em) {
+  :root {
+    --page-gutter: 32px;
+    --section-gap: clamp(100px, 12vw, 140px);
+    --action-gap: 32px;
+    --font-size-hero: 3.25rem;
+    --font-size-title: 2.25rem;
+    --font-size-label: 1.375rem;
+    --font-size-body: 1.25rem;
+    --font-size-button: 1.25rem;
+    --button-height: 52px;
+    --button-width: 160px;
+  }
+}
+
+/* От 992 px */
+@media (min-width: 62em) {
+  :root {
+    --font-size-hero: clamp(4rem, 6.25vw, 5rem);
+    --font-size-title: 2.5rem;
+  }
+}
+
+/* От 1200 px */
+@media (min-width: 75em) {
+  :root {
+    --page-gutter: 24px;
+    --section-gap: 170px;
+    --action-gap: 40px;
+    --font-size-title: 2.75rem;
+    --font-size-label: 1.625rem;
+    --font-size-body: 1.375rem;
+    --font-size-button: 1.375rem;
+    --button-height: 58px;
+    --button-width: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-duration: 0s;
+  }
+}
