@@ -1,0 +1,208 @@
+.feature {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding-top: 16px;
+}
+
+.feature + .feature {
+  padding-top: var(--section-gap);
+}
+
+.feature:last-child {
+  padding-bottom: var(--section-gap);
+}
+
+.feature__inner {
+  display: grid;
+  max-width: 520px;
+  row-gap: 36px;
+}
+
+.feature__heading .section-title {
+  margin-top: 12px;
+  max-width: 10.5em;
+  text-wrap: balance;
+}
+
+.feature__media {
+  --dots-offset: -18px;
+  position: relative;
+  width: 90%;
+  justify-self: center;
+}
+
+.feature__media img {
+  width: 100%;
+}
+
+.feature__media::after {
+  content: "";
+  position: absolute;
+  top: var(--dots-offset);
+  left: var(--dots-offset);
+  width: 20.85%;
+  aspect-ratio: 118 / 134;
+  background: url("../../assets/icons/decorative/dots.svg") center / contain no-repeat;
+}
+
+.feature--reverse .feature__media::after {
+  inset: auto var(--dots-offset) var(--dots-offset) auto;
+}
+
+.feature__example {
+  display: none;
+}
+
+.feature__body p {
+  text-wrap: pretty;
+}
+
+.feature__details {
+  margin-top: var(--action-gap);
+  scroll-margin-block: 88px 24px;
+}
+
+.feature__details summary {
+  display: grid;
+  place-items: center;
+  width: min(100%, 160px);
+  list-style: none;
+}
+
+.feature__details summary::-webkit-details-marker {
+  display: none;
+}
+
+.feature__details[open] .feature__more,
+.feature__details:not([open]) .feature__less {
+  display: none;
+}
+
+.feature__details p {
+  margin-top: 24px;
+}
+
+@media (min-width: 30em) {
+  .feature__heading .section-title {
+    max-width: none;
+  }
+}
+
+@media (min-width: 48em) {
+  .feature {
+    padding-top: 48px;
+  }
+
+  .feature__inner {
+    max-width: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "photo heading"
+      "photo body";
+    gap: 16px 5%;
+  }
+
+  .feature--reverse .feature__inner {
+    grid-template-areas:
+      "heading photo"
+      "body    photo";
+  }
+
+  .feature__heading {
+    grid-area: heading;
+    align-self: end;
+  }
+
+  .feature__heading .section-title {
+    margin-top: 16px;
+  }
+
+  .feature__media {
+    --dots-offset: -22px;
+    grid-area: photo;
+    align-self: center;
+    width: 100%;
+  }
+
+  .feature__body {
+    grid-area: body;
+    align-self: start;
+  }
+
+  .feature__details {
+    scroll-margin-top: 24px;
+  }
+
+  .feature__details summary {
+    width: var(--button-width);
+  }
+}
+
+@media (min-width: 62em) {
+  .feature__example {
+    display: inline;
+  }
+}
+
+@media (min-width: 75em) {
+  .feature {
+    padding-top: 63px;
+  }
+
+  .feature + .feature {
+    padding-top: calc(var(--section-gap) + 43px);
+  }
+
+  /* В макете на фото приходится 566 px, на текст 502 px. */
+  .feature__inner {
+    grid-template-columns: 566fr 502fr;
+    gap: 22px 8.72%;
+  }
+
+  .feature--reverse .feature__inner {
+    grid-template-columns: 502fr 566fr;
+  }
+
+  .feature__heading .section-title {
+    margin-top: 28px;
+    text-wrap: wrap;
+  }
+
+  .feature__details {
+    margin-top: 49px;
+  }
+}
+
+@media (min-width: 81.25em) {
+  .feature__media {
+    --dots-offset: -43px;
+  }
+}
+
+@media (min-width: 90em) {
+  .feature {
+    position: relative;
+    background:
+      url("../../assets/icons/decorative/waist.svg") 69% 14px no-repeat,
+      url("../../assets/icons/decorative/jump-rope.svg") right 3.125% top 190px no-repeat,
+      url("../../assets/icons/decorative/squats.svg") left 3.125% top 65% no-repeat;
+  }
+
+  .feature--reverse {
+    background:
+      url("../../assets/icons/decorative/barbell.svg") 70% top no-repeat,
+      url("../../assets/icons/decorative/bridge.svg") 30.5% 148px no-repeat,
+      url("../../assets/icons/decorative/seated-lift.svg") left 3.125% top 456px no-repeat;
+  }
+
+  .feature:not(.feature--reverse)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -80px;
+    width: 132px;
+    height: 285px;
+    background: url("../../assets/icons/decorative/blocks.svg") center / contain no-repeat;
+    transform: scaleX(-1);
+  }
+}
