@@ -30,3 +30,8 @@ function updateHeader() {
 window.addEventListener('scroll', updateHeader, { passive: true });
 mobile.addEventListener('change', showHeader);
 header.addEventListener('focusin', showHeader);
+
+const menu = header.querySelector('.header__menu');
+menu.addEventListener('click', (event) => {
+  if (event.target.closest('a[href]')) menu.hidePopover();
+});

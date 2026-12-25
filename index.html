@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/sections/header.css">
     <link rel="stylesheet" href="css/sections/hero.css">
+    <link rel="stylesheet" href="css/sections/services.css">
     <script src="js/header.js" defer></script>
+    <script src="js/services.js" defer></script>
   </head>
   <body id="home">
     <header class="header">
@@ -22,7 +24,7 @@
 
         <nav class="header__nav" aria-label="Main">
           <a class="header__link" href="#home" aria-current="page">Home</a>
-          <a class="header__link" role="link" aria-disabled="true">Training</a>
+          <a class="header__link" href="#services">Training</a>
           <a class="header__link" role="link" aria-disabled="true">Contact</a>
         </nav>
 
@@ -38,8 +40,8 @@
                   popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
         </div>
         <nav class="header__links" aria-label="Menu">
-          <a class="header__link" href="./index.html" aria-current="page">Home</a>
-          <a class="header__link" role="link" aria-disabled="true">Training</a>
+          <a class="header__link" href="#home" aria-current="page">Home</a>
+          <a class="header__link" href="#services">Training</a>
           <a class="header__link" role="link" aria-disabled="true">Contact</a>
         </nav>
         <button class="button button--primary" type="button" disabled>Join Now</button>
@@ -56,7 +58,7 @@
           </p>
           <div class="hero__actions">
             <button class="button button--primary" type="button" disabled>Join Now</button>
-            <button class="button button--secondary" type="button" disabled>Know More</button>
+            <a class="button button--secondary" href="#services">Know More</a>
           </div>
         </div>
 
@@ -68,6 +70,75 @@
           </button>
         </div>
         <span class="hero__watermark" aria-hidden="true">Exercise</span>
+      </section>
+
+      <section class="services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <p class="section-label">Our Services</p>
+          <h2 class="section-title services__title" id="services-title">
+            Awesome Packages That We Offer For Our Clients
+          </h2>
+
+          <ul class="services__list">
+            <li class="service-card">
+              <img class="service-card__icon" src="assets/icons/services/meditation.svg" width="63" height="63" alt="">
+              <h3 class="service-card__title">Meditation<br>Programme</h3>
+              <details>
+                <summary class="text-link">
+                  <span class="service-card__more">Learn more</span>
+                  <span class="service-card__less">Show less</span>
+                  <span class="visually-hidden"> about meditation</span>
+                </summary>
+                <p>Follow a guided meditation with breathing exercises and a quiet body scan.</p>
+              </details>
+            </li>
+            <li class="service-card">
+              <img class="service-card__icon" src="assets/icons/services/muscle.svg" width="67" height="67" alt="">
+              <h3 class="service-card__title">Muscle<br>Building</h3>
+              <details>
+                <summary class="text-link">
+                  <span class="service-card__more">Learn more</span>
+                  <span class="service-card__less">Show less</span>
+                  <span class="visually-hidden"> about muscle building</span>
+                </summary>
+                <p>Practise squats, presses and rows with free weights and resistance machines.</p>
+              </details>
+            </li>
+            <li class="service-card service-card--active">
+              <img class="service-card__icon" src="assets/icons/services/cardio.svg" width="72" height="72" alt="">
+              <h3 class="service-card__title">Cardio<br>Programme</h3>
+              <details>
+                <summary class="text-link">
+                  <span class="service-card__more">Learn more</span>
+                  <span class="service-card__less">Show less</span>
+                  <span class="visually-hidden"> about cardio</span>
+                </summary>
+                <p>Alternate short bursts of running or cycling with easy recovery intervals.</p>
+              </details>
+            </li>
+            <li class="service-card">
+              <img class="service-card__icon" src="assets/icons/services/nutrition.svg" width="63" height="63" alt="">
+              <h3 class="service-card__title">Nutrition<br>Supports</h3>
+              <details>
+                <summary class="text-link">
+                  <span class="service-card__more">Learn more</span>
+                  <span class="service-card__less">Show less</span>
+                  <span class="visually-hidden"> about nutrition</span>
+                </summary>
+                <p>Explore meal ideas and plan snacks around your training schedule.</p>
+              </details>
+            </li>
+          </ul>
+
+          <div class="services__controls" hidden>
+            <button type="button" data-step="-1" aria-label="Previous service">
+              <img src="assets/icons/ui/arrow-left.svg" width="14" height="14" alt="">
+            </button>
+            <button type="button" data-step="1" aria-label="Next service">
+              <img src="assets/icons/ui/arrow-right.svg" width="31" height="31" alt="">
+            </button>
+          </div>
+        </div>
       </section>
     </main>
   </body>

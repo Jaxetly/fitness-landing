@@ -1,0 +1,212 @@
+.services {
+  margin-top: var(--section-gap);
+  padding-bottom: 64px;
+  scroll-margin-top: 96px;
+  text-align: center;
+}
+
+.services__title {
+  max-width: 14em;
+  margin: 16px auto 36px;
+  text-wrap: balance;
+}
+
+.services__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 4vw, 24px);
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.service-card {
+  padding: 24px 8px 8px;
+  background-color: var(--color-surface);
+  border: 0.5px solid var(--color-border);
+  border-radius: 8px 8px 8px 26px;
+  overflow-wrap: anywhere;
+  transition: box-shadow var(--transition-duration) ease;
+}
+
+.service-card__icon {
+  width: 56px;
+  height: 56px;
+  margin-inline: auto;
+  object-fit: scale-down;
+}
+
+.service-card__title {
+  margin-block: 16px 6px;
+  font: 700 clamp(1.125rem, 5vw, 1.5rem) / 1.2 var(--font-body);
+}
+
+.service-card details {
+  scroll-margin-bottom: 32px;
+}
+
+.service-card summary {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.service-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card details[open] .service-card__more,
+.service-card details:not([open]) .service-card__less {
+  display: none;
+}
+
+.service-card p {
+  padding: 4px 4px 12px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.service-card:is(:hover, :focus-within, :has(details[open])),
+.services__list:not(:has(.service-card:hover, :focus-within)) .service-card--active {
+  --link-height: 75px;
+  --link-opacity: 1;
+  box-shadow: var(--shadow-card);
+}
+
+.services__controls {
+  display: none;
+}
+
+@media (min-width: 48em) {
+  .services {
+    margin-top: 16px;
+    scroll-margin-top: 40px;
+  }
+
+  .services__title {
+    margin-block: 12px 24px;
+    text-wrap: wrap;
+  }
+
+  .services__list {
+    row-gap: 18px;
+  }
+
+  .service-card {
+    padding: 10px 20px 4px;
+  }
+
+  .service-card__title {
+    margin-block: 6px 0;
+    font-size: 1.375rem;
+  }
+
+  .service-card p {
+    font-size: 1.125rem;
+  }
+}
+
+@media (width > 64em) {
+  .services {
+    margin-top: min(8.4375vw, 135px);
+    padding-bottom: 120px;
+  }
+
+  .services__title {
+    margin-block: 28px 57px;
+  }
+
+  .services__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    max-width: none;
+  }
+
+  .service-card {
+    padding: 59px 20px 23px;
+    border-radius: 5px 5px 5px 35px;
+  }
+
+  .service-card__icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .service-card__title {
+    margin-block: 43px 0;
+    font-size: 1.5rem;
+  }
+
+  .service-card details {
+    display: flow-root;
+  }
+
+  .service-card summary {
+    margin-top: 31px;
+  }
+}
+
+@media (width > 64em) and (hover: hover) and (pointer: fine) {
+  .services__list {
+    align-items: start;
+    min-height: 332px;
+  }
+
+  /* Скрытая ссылка остаётся доступной по Tab и появляется при фокусе. */
+  .service-card details:not([open]) {
+    height: var(--link-height, 25px);
+    opacity: var(--link-opacity, 0);
+    overflow: clip;
+    transition: height var(--transition-duration) ease, opacity var(--transition-duration) ease;
+  }
+
+  .service-card summary:focus-visible {
+    outline-offset: -2px;
+  }
+
+  .services__controls:not([hidden]) {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .services__controls button {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 44px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    transition: transform var(--transition-duration) ease;
+  }
+
+  .services__controls button:hover {
+    transform: scale(1.2);
+  }
+
+  .services__controls button:last-child img {
+    filter: drop-shadow(0 10px 5px rgb(255 38 37 / 25%));
+  }
+}
+
+@media (min-width: 75em) {
+  .services {
+    position: relative;
+    max-width: 1600px;
+    margin-inline: auto;
+  }
+
+  .services::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    left: 3.875%;
+    width: 52px;
+    height: 52px;
+    background: url("../../assets/icons/decorative/bridge.svg") center / contain no-repeat;
+  }
+}
