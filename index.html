@@ -13,9 +13,11 @@
     <link rel="stylesheet" href="css/sections/hero.css">
     <link rel="stylesheet" href="css/sections/services.css">
     <link rel="stylesheet" href="css/sections/feature.css">
+    <link rel="stylesheet" href="css/sections/instructors.css">
     <script src="js/header.js" defer></script>
     <script src="js/services.js" defer></script>
     <script src="js/feature.js" defer></script>
+    <script src="js/instructors.js" defer></script>
   </head>
   <body id="home">
     <header class="header">
@@ -199,6 +201,46 @@
                 A quiet swim might help you unwind, while a group class might leave you energised.
               </p>
             </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="instructors" id="instructors" aria-labelledby="instructors-title">
+        <div class="container instructors__inner">
+          <p class="section-label">Our Instructors</p>
+          <h2 class="section-title instructors__title" id="instructors-title">
+            Meet Our Extremely Talented Trainers
+          </h2>
+
+          <ul class="instructors__list" id="trainers" aria-label="Trainers">
+            <li class="instructor">
+              <img class="instructor__portrait" src="assets/images/instructors/jason-holder.webp"
+                   width="404" height="563" loading="lazy" alt="">
+              <h3 class="instructor__name">Jason Holder</h3>
+              <p>Cardio Expert</p>
+            </li>
+            <li class="instructor">
+              <img class="instructor__portrait" src="assets/images/instructors/monica-sellesa.webp"
+                   width="399" height="473" loading="lazy" alt="">
+              <h3 class="instructor__name">Monica Sellesa</h3>
+              <p>Nutrition Expert</p>
+            </li>
+            <li class="instructor">
+              <img class="instructor__portrait" src="assets/images/instructors/jhonson-russoe.webp"
+                   width="407" height="563" loading="lazy" alt="">
+              <h3 class="instructor__name">Jhonson Russoe</h3>
+              <p>Meditation Expert</p>
+            </li>
+          </ul>
+
+          <div class="instructors__controls" hidden>
+            <button type="button" aria-label="Previous instructor" aria-controls="trainers" data-step="-1">
+              <img src="assets/icons/ui/arrow-left.svg" width="14" height="14" alt="">
+            </button>
+            <button type="button" aria-label="Next instructor" aria-controls="trainers" data-step="1">
+              <img src="assets/icons/ui/arrow-right.svg" width="31" height="31" alt="">
+            </button>
+            <span class="visually-hidden" role="status"></span>
           </div>
         </div>
       </section>
