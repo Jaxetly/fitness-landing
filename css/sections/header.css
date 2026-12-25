@@ -1,8 +1,18 @@
+html {
+  scrollbar-gutter: stable;
+}
+
+html:has(.header__menu:popover-open) {
+  overflow: hidden;
+}
+
 .header {
   --header-top: 16px;
-  position: absolute;
-  inset: var(--header-top) 0 auto;
+  position: sticky;
+  top: 0;
   z-index: 1;
+  padding-block: var(--header-top);
+  background-color: var(--color-background);
 }
 
 .header__inner,
@@ -64,6 +74,7 @@
   inset: 0 0 auto;
   width: 100%;
   max-height: 100dvh;
+  overflow-y: auto;
   margin: 0;
   padding: var(--header-top) var(--page-gutter) 32px;
   background-color: var(--color-background);
@@ -110,6 +121,11 @@
     --header-top: 24px;
     /* На широких экранах кнопка меню остаётся правее лица на фото. */
     --menu-inset: clamp(var(--page-gutter), (100% - var(--container-width)) / 2, 14%);
+    position: absolute;
+    inset: var(--header-top) 0 auto;
+    padding-block: 0;
+    background-color: transparent;
+    anchor-name: --header;
   }
 
   .header__inner > .header__toggle {
@@ -126,10 +142,15 @@
   }
 
   .header__menu {
-    inset: var(--header-top) var(--menu-inset) auto auto;
+    --menu-gap: 12px;
+    --menu-padding-top: calc(var(--header-top) - var(--menu-gap));
+    --menu-padding-inline: min(28px, var(--menu-inset) - var(--menu-gap));
+    /* Крестик остаётся на месте бургера, а панель выступает за его края. */
+    inset: var(--menu-gap) calc(var(--menu-inset) - var(--menu-padding-inline)) auto auto;
+    top: calc(max(0px, anchor(--header top)) - var(--menu-padding-top));
     width: 320px;
     max-height: calc(100dvh - 2 * var(--header-top));
-    padding: 20px 28px 32px;
+    padding: var(--menu-padding-top) var(--menu-padding-inline) 32px;
   }
 
   .header__links {
