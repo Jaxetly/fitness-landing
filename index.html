@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="css/sections/instructors.css">
     <link rel="stylesheet" href="css/sections/testimonials.css">
     <link rel="stylesheet" href="css/sections/subscribe.css">
+    <link rel="stylesheet" href="css/sections/footer.css">
     <script src="js/header.js" defer></script>
     <script src="js/services.js" defer></script>
     <script src="js/feature.js" defer></script>
@@ -87,7 +88,7 @@
           </h2>
 
           <ul class="services__list">
-            <li class="service-card">
+            <li class="service-card" id="meditation" tabindex="-1">
               <img class="service-card__icon" src="assets/icons/services/meditation.svg" width="63" height="63" alt="">
               <h3 class="service-card__title">Meditation<br>Programme</h3>
               <details>
@@ -123,7 +124,7 @@
                 <p>Alternate short bursts of running or cycling with easy recovery intervals.</p>
               </details>
             </li>
-            <li class="service-card">
+            <li class="service-card" id="nutrition" tabindex="-1">
               <img class="service-card__icon" src="assets/icons/services/nutrition.svg" width="63" height="63" alt="">
               <h3 class="service-card__title">Nutrition<br>Supports</h3>
               <details>
@@ -149,7 +150,7 @@
       </section>
 
       <section class="feature" aria-labelledby="health-title">
-        <div class="container feature__inner">
+        <div class="container feature__inner" id="features">
           <div class="feature__heading">
             <p class="section-label">Health Benefits</p>
             <h2 class="section-title" id="health-title">Physical Exercise Gives Your&nbsp;Body The&nbsp;Wings</h2>
@@ -179,7 +180,7 @@
       </section>
 
       <section class="feature feature--reverse" aria-labelledby="moods-title">
-        <div class="container feature__inner">
+        <div class="container feature__inner" id="activity">
           <div class="feature__heading">
             <p class="section-label">Improve Moods</p>
             <h2 class="section-title" id="moods-title">Makes You More Active And Improve&nbsp;Moods</h2>
@@ -305,5 +306,63 @@
         </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="footer__logo" href="#home" aria-label="Golds Gym home">
+              <img src="assets/icons/logo-full.svg" width="202" height="52" alt="Golds Gym">
+            </a>
+            <p class="footer__intro">Fitness and nutrition for better health.</p>
+            <p class="footer__description">
+              A Modified Fitness Club that provides fitness &amp; nutrition related services to improve your health
+            </p>
+            <ul class="footer__socials" aria-label="Social networks">
+              <li><img src="assets/icons/social/facebook.svg" width="45" height="45" alt="Facebook"></li>
+              <li><img src="assets/icons/social/twitter.svg" width="45" height="45" alt="Twitter"></li>
+              <li><img src="assets/icons/social/google-plus.svg" width="45" height="45" alt="Google Plus"></li>
+              <li><img src="assets/icons/social/linkedin.svg" width="45" height="45" alt="LinkedIn"></li>
+            </ul>
+          </div>
+
+          <section class="footer__group">
+            <h2>Resources</h2>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li>Pricing</li>
+              <li><a href="#activity">Activity</a></li>
+              <li><a href="#instructors">Instructors</a></li>
+            </ul>
+          </section>
+
+          <section class="footer__group">
+            <h2>About</h2>
+            <ul>
+              <li>Blog</li>
+              <li>FAQs</li>
+              <li>Policy</li>
+              <li>Contact</li>
+            </ul>
+          </section>
+
+          <section class="footer__group footer__group--helpful">
+            <h2>Helpful Links</h2>
+            <ul>
+              <li><a href="#subscribe">Articles</a></li>
+              <li><a href="#nutrition">Nutrition</a></li>
+              <li><a href="#meditation">Meditation</a></li>
+              <li><a href="#services">Services</a></li>
+            </ul>
+          </section>
+        </div>
+
+        <p class="footer__copyright">
+          <span>© Golds Gym</span>
+          <span>Created with <img src="assets/icons/ui/heart.svg" width="11" height="11" alt="love">
+            by Sajib Das Supriyo for Twinkle Creative. All rights reserved</span>
+        </p>
+      </div>
+    </footer>
   </body>
 </html>

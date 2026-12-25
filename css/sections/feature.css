@@ -14,6 +14,7 @@
 
 .feature__inner {
   display: grid;
+  scroll-margin-top: 96px;
   max-width: 520px;
   row-gap: 36px;
 }
