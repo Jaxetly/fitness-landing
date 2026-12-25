@@ -15,10 +15,12 @@
     <link rel="stylesheet" href="css/sections/feature.css">
     <link rel="stylesheet" href="css/sections/instructors.css">
     <link rel="stylesheet" href="css/sections/testimonials.css">
+    <link rel="stylesheet" href="css/sections/subscribe.css">
     <script src="js/header.js" defer></script>
     <script src="js/services.js" defer></script>
     <script src="js/feature.js" defer></script>
     <script src="js/instructors.js" defer></script>
+    <script src="js/subscribe.js" defer></script>
   </head>
   <body id="home">
     <header class="header">
@@ -281,6 +283,25 @@
               </button>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="subscribe" id="subscribe" aria-labelledby="subscribe-title">
+        <div class="container subscribe__inner">
+          <h2 class="section-title" id="subscribe-title">Subscribe Our Fitness Articles</h2>
+          <p class="subscribe__intro">Get fitness tips in your inbox.</p>
+          <p class="subscribe__description">
+            Physical activity is defined as any bodily movement produced by
+            skeletal muscles that results in energy expenditure
+          </p>
+
+          <form class="subscribe__form" aria-labelledby="subscribe-title">
+            <label class="visually-hidden" for="subscribe-email">Email address</label>
+            <input class="subscribe__email" id="subscribe-email" name="email" type="email"
+                   placeholder="Type Your Email Address" autocomplete="email" required>
+            <button class="button button--primary" type="submit" disabled>Subscribe</button>
+          </form>
+          <p class="subscribe__status" role="status"><noscript>Demo only. Email subscriptions are unavailable.</noscript></p>
         </div>
       </section>
     </main>

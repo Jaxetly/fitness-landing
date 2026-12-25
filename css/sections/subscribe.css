@@ -1,0 +1,123 @@
+.subscribe {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding-block: calc(var(--section-gap) + 28px) 24px;
+  text-align: center;
+}
+
+.subscribe__inner {
+  max-width: 440px;
+}
+
+.subscribe .section-title {
+  max-width: 9em;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+.subscribe__intro {
+  margin-top: 12px;
+}
+
+.subscribe__description {
+  display: none;
+}
+
+.subscribe__form {
+  display: grid;
+  gap: 16px;
+  margin-top: var(--action-gap);
+}
+
+.subscribe__email {
+  min-width: 0;
+  min-height: var(--button-height);
+  padding: 0 24px;
+  border: 0;
+  border-radius: 40px;
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-form);
+}
+
+.subscribe__status {
+  min-height: 1.6em;
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
+@media (min-width: 48em) {
+  .subscribe {
+    padding-block: calc(var(--section-gap) + 36px) 88px;
+    background:
+      url("../../assets/icons/decorative/barbell.svg") 9% 56px / 44px auto no-repeat,
+      url("../../assets/icons/decorative/waist.svg") 91% 56px / 40px auto no-repeat,
+      url("../../assets/icons/decorative/seated-lift.svg") left 7% bottom 44px / 44px auto no-repeat,
+      url("../../assets/icons/decorative/running.svg") right 7% bottom 44px / 44px auto no-repeat;
+  }
+
+  .subscribe__inner {
+    max-width: 600px;
+  }
+
+  .subscribe__form {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 9px;
+    border-radius: 40px;
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-form);
+  }
+
+  .subscribe__email {
+    box-shadow: none;
+  }
+
+  .subscribe__form .button {
+    box-shadow: none;
+  }
+}
+
+@media (min-width: 62em) {
+  .subscribe__inner {
+    max-width: 632px;
+  }
+
+  .subscribe .section-title {
+    max-width: none;
+  }
+
+  .subscribe__intro {
+    display: none;
+  }
+
+  .subscribe__description {
+    display: block;
+    max-width: 27em;
+    margin: 24px auto 0;
+  }
+
+  .subscribe__form {
+    --button-width: 170px;
+    margin-top: 52px;
+  }
+
+  .subscribe__email {
+    padding-left: 70px;
+    font-size: 1.25rem;
+  }
+
+  .subscribe__form .button {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 75em) {
+  .subscribe {
+    padding-block: calc(var(--section-gap) + 61px) 220px;
+    background:
+      url("../../assets/icons/decorative/blocks.svg") left 124px / 147px auto no-repeat,
+      url("../../assets/icons/decorative/waist.svg") 51.6% 105px no-repeat,
+      url("../../assets/icons/decorative/seated-lift.svg") 18.55% 521px no-repeat,
+      url("../../assets/icons/decorative/running.svg") 85.13% 497px no-repeat;
+  }
+}
