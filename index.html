@@ -9,6 +9,65 @@
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections/header.css">
+    <link rel="stylesheet" href="css/sections/hero.css">
   </head>
-  <body></body>
+  <body id="home">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="header__logo" href="#home" aria-label="Golds Gym home">
+          <img src="assets/icons/logo.svg" width="48" height="48" alt="">
+        </a>
+
+        <nav class="header__nav" aria-label="Main">
+          <a class="header__link" href="#home" aria-current="page">Home</a>
+          <a class="header__link" role="link" aria-disabled="true">Training</a>
+          <a class="header__link" role="link" aria-disabled="true">Contact</a>
+        </nav>
+
+        <button class="header__toggle" type="button" popovertarget="menu" aria-label="Open menu">
+          <img src="assets/icons/ui/menu.svg" width="34" height="34" alt="">
+        </button>
+      </div>
+
+      <div class="header__menu" id="menu" popover>
+        <div class="header__menu-top">
+          <img src="assets/icons/logo.svg" width="48" height="48" alt="">
+          <button class="header__toggle header__toggle--close" type="button"
+                  popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"></button>
+        </div>
+        <nav class="header__links" aria-label="Menu">
+          <a class="header__link" href="./index.html" aria-current="page">Home</a>
+          <a class="header__link" role="link" aria-disabled="true">Training</a>
+          <a class="header__link" role="link" aria-disabled="true">Contact</a>
+        </nav>
+        <button class="button button--primary" type="button" disabled>Join Now</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="section-label hero__label">Fitness Club</p>
+          <h1 class="hero__title" id="hero-title">Sweat, Smile<br>And Repeat</h1>
+          <p class="hero__description">
+            A gym is a club, building, or large room, usually containing special equipment for working out.
+          </p>
+          <div class="hero__actions">
+            <button class="button button--primary" type="button" disabled>Join Now</button>
+            <button class="button button--secondary" type="button" disabled>Know More</button>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <img class="hero__photo" src="assets/images/hero/hero.webp" width="1137" height="1511"
+               alt="Woman carrying a gym bag, a yoga mat and a water bottle" fetchpriority="high">
+          <button class="hero__play" type="button" aria-label="Play video" disabled>
+            <img src="assets/icons/ui/play.svg" width="41" height="41" alt="">
+          </button>
+        </div>
+        <span class="hero__watermark" aria-hidden="true">Exercise</span>
+      </section>
+    </main>
+  </body>
 </html>

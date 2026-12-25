@@ -32,6 +32,11 @@
   transition: box-shadow var(--transition-duration) ease;
 }
 
+.button:disabled {
+  pointer-events: none;
+  opacity: 1;
+}
+
 .button--primary {
   background-color: var(--color-accent);
   color: var(--color-surface);
