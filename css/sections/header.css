@@ -116,6 +116,18 @@ html:has(.header__menu:popover-open) {
   }
 }
 
+@media (width < 48em) {
+  .header--hidden {
+    transform: translateY(-100%);
+  }
+}
+
+@media (width < 48em) and (prefers-reduced-motion: no-preference) {
+  .header {
+    transition: transform 220ms ease;
+  }
+}
+
 @media (min-width: 48em) {
   .header {
     --header-top: 24px;
