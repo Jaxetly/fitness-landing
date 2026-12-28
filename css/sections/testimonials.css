@@ -4,10 +4,6 @@
   padding-top: var(--section-gap);
 }
 
-.testimonials:last-child {
-  padding-bottom: calc(var(--section-gap) + 32px);
-}
-
 .testimonials__inner {
   display: grid;
   max-width: 520px;

@@ -8,10 +8,6 @@
   padding-top: var(--section-gap);
 }
 
-.feature:last-child {
-  padding-bottom: var(--section-gap);
-}
-
 .feature__inner {
   display: grid;
   scroll-margin-top: 96px;
