@@ -32,6 +32,21 @@ mobile.addEventListener('change', showHeader);
 header.addEventListener('focusin', showHeader);
 
 const menu = header.querySelector('.header__menu');
+
+menu.addEventListener('keydown', (event) => {
+  if (event.key !== 'Tab') return;
+
+  const items = menu.querySelectorAll('button:enabled, a[href]');
+  const first = items[0];
+  const last = items[items.length - 1];
+
+  // На границе меню продолжаем обход с противоположного края.
+  if (event.target === (event.shiftKey ? first : last)) {
+    event.preventDefault();
+    (event.shiftKey ? last : first).focus();
+  }
+});
+
 menu.addEventListener('click', (event) => {
   if (event.target.closest('a[href]')) menu.hidePopover();
 });
