@@ -1,0 +1,138 @@
+html:has(.join[open]) {
+  overflow: hidden;
+}
+
+.join {
+  width: 480px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 6px 6px 6px 40px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-size: 1.125rem;
+  text-align: center;
+  overscroll-behavior: contain;
+}
+
+.join::backdrop {
+  background-color: rgb(58 18 18 / 42%);
+}
+
+.join__panel {
+  padding: 28px clamp(20px, 6vw, 44px);
+}
+
+.join__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  outline-offset: -2px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.join__close::before,
+.join__close::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 24px;
+  height: 3px;
+  background-color: var(--color-accent);
+  transform: rotate(45deg);
+}
+
+.join__close::after {
+  transform: rotate(-45deg);
+}
+
+.join__close:hover {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.join__logo {
+  margin: 0 auto 16px;
+}
+
+.join h2 {
+  font-size: clamp(1.75rem, 8vw, 2.25rem);
+}
+
+.join__form label {
+  display: block;
+  margin-top: 16px;
+  color: var(--color-heading);
+  font: 600 1rem / 1.4 var(--font-heading);
+  text-align: left;
+}
+
+.join__form input,
+.join__form select {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 8px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 28px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font: 1.125rem / 1.4 var(--font-body);
+}
+
+.join__form select {
+  appearance: none;
+  padding-right: 40px;
+  background: var(--color-surface) url("../../assets/icons/ui/chevron-down.svg") right 18px center / 14px no-repeat;
+  cursor: pointer;
+}
+
+.join__form select:invalid {
+  color: var(--color-placeholder);
+}
+
+.join__form option {
+  color: var(--color-text);
+}
+
+.join .button {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.join__note {
+  margin-top: 14px;
+  font-size: 1rem;
+}
+
+.join__result {
+  padding-block: 12px;
+}
+
+@media (max-height: 39em) {
+  .join__panel {
+    padding-block: 16px;
+  }
+
+  .join__logo {
+    width: 34px;
+    margin-bottom: 8px;
+  }
+
+  .join__form label {
+    margin-top: 10px;
+  }
+
+  .join .button {
+    margin-top: 16px;
+  }
+}
